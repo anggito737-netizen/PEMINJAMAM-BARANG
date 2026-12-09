@@ -1,0 +1,2 @@
+-- Migrasi ini sudah digantikan oleh migrasi_barcode_unit.sql.
+-- Jangan jalankan skrip barcode satu-per-jenis barang untuk sistem barcode per unit.
